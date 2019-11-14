@@ -10,7 +10,17 @@
 </bean>
 ```
 2. Setter injection
+```
+<bean id="myCricketCoach" class="io.github.alanchu.CricketCoach">
+  <property name="fortuneService" ref="myFortuneService" />
+</bean>	
+```
 3. Literal Value Injection
+```
+<property name="emailAddress" value="thebestcoach@yahoo.com" />
+<property name="team" value="Sunrisers Hyderabad" />
+```
+* Full config file below
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -33,7 +43,6 @@
 		<property name="fortuneService" ref="myFortuneService" />
 		<property name="emailAddress" value="thebestcoach@yahoo.com" />
 		<property name="team" value="Sunrisers Hyderabad" />
-		
 	</bean>	
 
     <bean id="myLoggerConfig" class="io.github.alanchu.MyLoggerConfig" init-method="initLogger">

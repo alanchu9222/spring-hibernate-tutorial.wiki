@@ -12,3 +12,4 @@
 * [Spring.io article](https://spring.io/guides/tutorials/react-and-spring-data-rest/)
 * [stock price viewer](https://www.youtube.com/watch?v=rlS9eH5tEnY&t=58)
 * [authentication as a microservice](https://www.youtube.com/watch?v=SLc3cTlypwM)
+* [uber case study](https://youtu.be/Zed6udTPGro)

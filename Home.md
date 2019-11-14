@@ -7,3 +7,4 @@
 1. Spring Expression Language
 ### 4 Context
 
+# [Tools Setup](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/Setup)

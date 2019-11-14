@@ -4,14 +4,14 @@
 
 ## Spring Development Process
 ### A Spring Bean is a Java Object generated from a Spring container 
-### 1. Configure Spring Beans
-### 2. Create Spring Container - Application Context
-1. ClassPathXml
-2. AnnotationConfig
-3. GenericWeb
-### 3. Retrieve Beans from Spring Container
+1. Configure Spring Beans
+2. Create Spring Container - Application Context
+* ClassPathXml
+* AnnotationConfig
+* GenericWeb
+3. Retrieve Beans from Spring Container
 
-### Hello Spring App
+### Hello Spring App Example
 1. Create the Main and Components
 2. Create the interface
 3. Create application context file

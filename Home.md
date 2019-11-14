@@ -15,3 +15,4 @@
 * [uber case study](https://youtu.be/Zed6udTPGro)
 * [expense app - microservices](https://youtu.be/avvrsnYFXIE)
 * [Wisdom - Siamak](https://www.youtube.com/watch?v=GlhkXJnWZ4U)
+* [Serverless - AWS](https://www.youtube.com/watch?v=Bro0uFVDrWY&list=PL0IirLZnND3XMBTnmqAjlUcw_rKOrxl5X&index=9)

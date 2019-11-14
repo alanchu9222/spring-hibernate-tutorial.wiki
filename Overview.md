@@ -1,3 +1,12 @@
+# Core
+1. Beans
+2. Core
+* Bean Factory
+* Manage Bean Dependencies
+3. Spel
+* Spring Expression Language
+4. Context
+
 # Infrastructure
 1. Aspect Oriented Programming - add functions to objects declaratively - logging, security, transactions, etc  
 2. Aspects

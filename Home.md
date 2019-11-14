@@ -7,4 +7,5 @@
 
 # References
 [Springboot and React Deployment](https://www.youtube.com/watch?v=P6rwKHnXUJI&t=355)
+[OKTA article](https://developer.okta.com/blog/2018/07/19/simple-crud-react-and-spring-boot)
 [Springboot react and EC2](https://youtu.be/ueKwBqobijE)

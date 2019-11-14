@@ -3,3 +3,7 @@
 ### [Inversion Of Control](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/InversionOfControl)
 ### [Dependency Injection](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/DependencyInjection)
 ### [Bean Scopes](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/BeanScope)
+
+
+# References
+[Springboot and React Deployment](https://www.youtube.com/watch?v=P6rwKHnXUJI&t=355)

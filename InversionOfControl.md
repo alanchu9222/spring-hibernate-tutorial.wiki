@@ -34,7 +34,7 @@ public class HelloSpringApp {
 }
 ```
 * Note: Context creation: ClassPathXmlApplicationContext 
-* Note: Getting the bean using the name of the bean and he interface: 
+* Note: Getting the bean using the name of the bean and the interface: 
 ```
 Coach theCoach = context.getBean("myCoach", Coach.class);
 ```

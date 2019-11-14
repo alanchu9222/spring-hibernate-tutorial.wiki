@@ -20,6 +20,21 @@
 <property name="emailAddress" value="thebestcoach@yahoo.com" />
 <property name="team" value="Sunrisers Hyderabad" />
 ```
+4. Loading literal values from a file
+```
+<context:property-placeholder location="classpath:sport.properties"/>
+<bean id="myCricketCoach" class="io.github.alanchu.CricketCoach">
+	<property name="fortuneService" ref="myFortuneService" />
+	<property name="emailAddress" value="${foo.email}" />
+	<property name="team" value="${foo.team}" />
+</bean>
+```
+* sport.properties
+```
+foo.email = "myeasycoach.yahoo.com"
+foo.team = "Royal Challengers Bangalore"
+```
+
 * Full config file below
 ```
 <?xml version="1.0" encoding="UTF-8"?>

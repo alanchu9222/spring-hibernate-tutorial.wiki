@@ -10,3 +10,4 @@
 [OKTA article](https://developer.okta.com/blog/2018/07/19/simple-crud-react-and-spring-boot)
 [Springboot react and EC2](https://youtu.be/ueKwBqobijE)
 [Spring.io article](https://spring.io/guides/tutorials/react-and-spring-data-rest/)
+[stock price viewer](https://www.youtube.com/watch?v=rlS9eH5tEnY&t=58)

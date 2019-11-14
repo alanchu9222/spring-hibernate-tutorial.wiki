@@ -14,3 +14,4 @@
 * [authentication as a microservice](https://www.youtube.com/watch?v=SLc3cTlypwM)
 * [uber case study](https://youtu.be/Zed6udTPGro)
 * [expense app - microservices](https://youtu.be/avvrsnYFXIE)
+* [Wisdom - Siamak](https://www.youtube.com/watch?v=GlhkXJnWZ4U)

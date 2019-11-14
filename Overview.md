@@ -1,5 +1,7 @@
 # Core
 1. Beans
+* Dependency Injection
+* Inversion of Control
 2. Core
 * Bean Factory
 * Manage Bean Dependencies

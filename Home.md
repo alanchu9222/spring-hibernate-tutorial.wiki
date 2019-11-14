@@ -7,3 +7,4 @@
 
 # References
 [Springboot and React Deployment](https://www.youtube.com/watch?v=P6rwKHnXUJI&t=355)
+[Springboot react and EC2](https://youtu.be/ueKwBqobijE)

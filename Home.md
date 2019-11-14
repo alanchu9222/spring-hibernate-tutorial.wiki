@@ -2,3 +2,4 @@
 ### [Tools Setup](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/Setup)
 ### [Inversion Of Control](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/InversionOfControl)
 ### [Dependency Injection](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/DependencyInjection)
+### [Bean Scopes](https://github.com/alanchu9222/spring-hibernate-tutorial/wiki/BeanScope)

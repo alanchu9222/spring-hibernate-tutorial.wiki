@@ -1,5 +1,3 @@
-Overview
-
 # Infrastructure
 1. Aspect Oriented Programming - add functions to objects declaratively - logging, security, transactions, etc  
 2. Aspects
